@@ -1,0 +1,84 @@
+{
+  "_nota": "Catálogo de DUOCRAFT (todo contenido propio). Esta copia viene dentro de la app; la oficial vive en GitHub Pages con el mismo formato. Rutas 'assets/...' = dentro de la app; rutas relativas = junto al catalogo.json en internet. tipo: addon | mundo | skin | textura | reto. fecha = día en que se agrega (lo de los últimos 7 días sale en 'Nuevo esta semana'). probado = {bedrock, fecha} de la prueba real (sello PROBADO; sin prueba no se pone). videoAyuda = video corto del canal de cómo se instala y usa (botón '¿NO TE FUNCIONÓ?'; sin video no sale el botón). publicoDesde = fecha y hora en que sale gratis para todos (antes, solo con el Pase DUOCRAFT; solo cuando las compras estén encendidas). videoGeneral = video \"Cómo instalar\" (botón ¿NO TE FUNCIONÓ? de las piezas sin video propio). PRO: archivo_pro SIEMPRE \"assets/contenido/...\" (va dentro del APK de la beta, nunca al GitHub público).",
+  "version": 4,
+  "items": [
+    {
+      "id": "navidad-con-pico",
+      "probado": {
+        "bedrock": "26.65",
+        "fecha": "2026-11-26"
+      },
+      "tipo": "addon",
+      "titulo": "Navidad con Pico",
+      "resumen": "12 adornos de Navidad para tu casa: luces que iluminan, regalos sorpresa, nochebuena y más.",
+      "descripcion": "¡Decora tu casa para Navidad! Este add-on agrega 12 adornos, todos con receta para supervivencia:\n- Luces navideñas que dan luz.\n- Esferas roja, dorada y azul.\n- Regalos sorpresa rojo y verde: al romperlos sueltan un premio al azar (galletas, hierro, oro, esmeralda, cohetes, pastel, manzana dorada... el diamante es el más raro, y a veces sale carbón).\n- Nochebuena, corona, calcetín, bloque de bastón de caramelo, estrella (da luz) y un cuadro de Pico navideño.\n\nLas luces y la estrella dan luz con cualquier gráfico; con Visuales vibrantes además brillan de colores.\n\nEstán en el inventario de creativo (pestaña Objetos). No hay que activar experimentos.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Paquetes de comportamiento > activa \"DUOCRAFT: Navidad con Pico\" (el de recursos se activa solo).\n\nLas capturas son del juego real, en una sala armada con los adornos del add-on.",
+      "portada": "img/navidad_portada.jpg",
+      "capturas": [
+        "img/navidad_sala.jpg",
+        "img/navidad_antes_despues.jpg",
+        "img/navidad_arbol.jpg",
+        "img/navidad_los_12.jpg"
+      ],
+      "archivo": "paquetes/duocraft_navidad_pico.mcaddon",
+      "nombreArchivo": "DUOCRAFT_Navidad_con_Pico.mcaddon",
+      "fecha": "2026-11-26",
+      "tamano": "33 KB",
+      "version": "Bedrock 1.21.50 o más nuevo",
+      "etiquetas": [
+        "navidad",
+        "christmas",
+        "decoracion",
+        "adornos",
+        "arbol",
+        "luces",
+        "regalos",
+        "nochebuena",
+        "estrella",
+        "pico",
+        "casa",
+        "muebles",
+        "mod"
+      ],
+      "sha256": "f8ead0d760b29d18772e6f1d6b268e69637f7289cb8d8b3e8670cc171ae02a3f",
+      "bytes": 33237
+    },
+    {
+      "id": "minerales-que-brillan",
+      "probado": {
+        "bedrock": "26.65",
+        "fecha": "2026-11-26"
+      },
+      "tipo": "addon",
+      "titulo": "Minerales que brillan",
+      "resumen": "Los minerales brillan en la oscuridad de las cuevas: encuentra diamantes sin antorchas.",
+      "descripcion": "El primer add-on de DUOCRAFT. Cambia el dibujo de 19 minerales para que se vean en la oscuridad: diamante, esmeralda, oro, hierro, cobre, redstone, lapislázuli y carbón (en piedra y en pizarra profunda), oro del Nether y escombros antiguos.\n\nCon Visuales vibrantes (o RTX) los minerales BRILLAN de verdad. Sin Visuales vibrantes se ven con colores más vivos y un borde oscuro, pero no brillan.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después actívalo en Ajustes > Recursos globales > Mis paquetes > \"DUOCRAFT: Minerales que brillan\". Para ver el brillo: Ajustes > Video > Modo de gráficos > Visuales vibrantes.\n\nSolo cambia texturas: no toca tus mundos. Las capturas son del juego real: la misma cueva de noche, con una sola antorcha al fondo.",
+      "portada": "img/minerales_portada.jpg",
+      "capturas": [
+        "img/minerales_cueva.jpg",
+        "img/minerales_comparacion.jpg",
+        "img/minerales_antes.jpg"
+      ],
+      "archivo": "paquetes/duocraft_minerales_brillan.mcpack",
+      "nombreArchivo": "DUOCRAFT_Minerales_que_brillan.mcpack",
+      "fecha": "2026-11-26",
+      "tamano": "38 KB",
+      "version": "Bedrock 1.21.120 o más nuevo",
+      "etiquetas": [
+        "minerales",
+        "brillo",
+        "brillan",
+        "luz",
+        "cuevas",
+        "diamantes",
+        "minar",
+        "mod",
+        "textura",
+        "graficos vibrantes",
+        "rtx"
+      ],
+      "sha256": "fc67c7157286441200c78ffc62c4dde8e42fec09a6faa651bb809cb6fbb71637",
+      "bytes": 38106
+    }
+  ],
+  "videoGeneral": ""
+}

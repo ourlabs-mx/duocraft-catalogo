@@ -1,0 +1,9 @@
+*
+!catalogo.json
+!catalogo.json.sig
+!img/
+!img/**
+!paquetes/
+!paquetes/**
+!.gitignore
+!.nojekyll
