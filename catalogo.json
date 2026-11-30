@@ -1,6 +1,6 @@
 {
   "_nota": "Catálogo de DUOCRAFT (todo contenido propio). Esta copia viene dentro de la app; la oficial vive en GitHub Pages con el mismo formato. Rutas 'assets/...' = dentro de la app; rutas relativas = junto al catalogo.json en internet. tipo: addon | mundo | skin | textura | reto. fecha = día en que se agrega (lo de los últimos 7 días sale en 'Nuevo esta semana'). probado = {bedrock, fecha} de la prueba real (sello PROBADO; sin prueba no se pone). videoAyuda = video corto del canal de cómo se instala y usa (botón '¿NO TE FUNCIONÓ?'; sin video no sale el botón). publicoDesde = fecha y hora en que sale gratis para todos (antes, solo con el Pase DUOCRAFT; solo cuando las compras estén encendidas). videoGeneral = video \"Cómo instalar\" (botón ¿NO TE FUNCIONÓ? de las piezas sin video propio). PRO: archivo_pro SIEMPRE \"assets/contenido/...\" (va dentro del APK de la beta, nunca al GitHub público).",
-  "version": 5,
+  "version": 7,
   "items": [
     {
       "id": "tala-de-pico",
@@ -11,7 +11,7 @@
       "tipo": "addon",
       "titulo": "Tala de Pico",
       "resumen": "Corta el árbol entero de un solo golpe con tu hacha. Agáchate para cortar un solo tronco.",
-      "descripcion": "Con un hacha en la mano, al romper un tronco cae el árbol entero: tronco y ramas, hasta 200 troncos de un golpe. Abajo te dice cuántos troncos cortó.\n\n- ¿Quieres cortar un solo tronco? Agáchate.\n- Solo corta árboles con hojas naturales: tus casas de troncos no se tocan.\n- Gasta durabilidad como el juego (Irrompibilidad la reduce) y se detiene antes de romper tu hacha.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Paquetes de comportamiento > activa \"DUOCRAFT: Tala de Pico\". No hay que activar experimentos.\n\nLas capturas son del juego real.\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
+      "descripcion": "Con un hacha en la mano, al romper un tronco cae el árbol entero: tronco y ramas, hasta 200 troncos de un golpe. Abajo te dice cuántos troncos cortó.\n\n- ¿Quieres cortar un solo tronco? Agáchate.\n- Solo corta árboles con hojas naturales: tus casas de troncos no se tocan.\n- Gasta durabilidad como el juego (Irrompibilidad la reduce) y se detiene antes de romper tu hacha.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Packs de comportamiento > Disponible > activa \"DUOCRAFT: Tala de Pico\". No hay que activar experimentos.\n\nLas capturas son del juego real.\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
       "portada": "img/tala_portada.jpg",
       "capturas": [
         "img/tala_cae.jpg",
@@ -39,7 +39,254 @@
         "mod"
       ],
       "sha256": "7d8d33687864614189161990c81e146f505449b7708efdf4abaefcfc4438454f",
-      "bytes": 19522
+      "bytes": 19522,
+      "tiene_pro": true,
+      "archivo_pro": "assets/contenido/duocraft_tala_pico_pro.mcpack",
+      "nombreArchivoPro": "DUOCRAFT_Tala_de_Pico_PRO.mcpack",
+      "lista_pro": [
+        "Las hojas caen al instante (sueltan lo de siempre: brotes, palos, manzanas).",
+        "El árbol se replanta solo con un brote del mismo árbol (si abajo hay tierra).",
+        "Todo lo que suelta el árbol llega a tus pies.",
+        "Hasta 400 troncos por golpe.",
+        "Abajo dice troncos, hojas y brotes replantados."
+      ],
+      "sha256_pro": "c82d2645e3b9a4b9ff3494b0ca1febd9376b4f1b816e7fef5ff9754c6d511f59",
+      "bytes_pro": 22284
+    },
+    {
+      "id": "mineria-en-vetas",
+      "probado": {
+        "bedrock": "26.65",
+        "fecha": "2026-11-26"
+      },
+      "tipo": "addon",
+      "titulo": "Minería en vetas",
+      "resumen": "Rompe un mineral con tu pico y se mina toda la veta. Agáchate para minar un solo bloque.",
+      "descripcion": "Con un pico en la mano, al romper un mineral se mina toda la veta: hasta 64 bloques, también en diagonal y aunque cruce de piedra a pizarra.\n\n- ¿Quieres minar un solo bloque? Agáchate.\n- Pide el pico correcto para cada mineral.\n- Respeta Fortuna y Toque de seda.\n- Lo que suelta la veta y la experiencia aparecen juntos donde rompiste el primer bloque.\n- Gasta durabilidad y se detiene antes de romper tu pico.\n\nMinerales: carbón, hierro, cobre, oro, lapislázuli, redstone, diamante, esmeralda, oro del Nether, cuarzo y escombros antiguos.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Packs de comportamiento > Disponible > activa \"DUOCRAFT: Minería en vetas\". No hay que activar experimentos.\n\nLas capturas son del juego real.\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
+      "portada": "img/mineria_en_vetas_portada.jpg",
+      "capturas": [
+        "img/mineria_en_vetas_1.jpg",
+        "img/mineria_en_vetas_2.jpg",
+        "img/mineria_en_vetas_3.jpg",
+        "img/mineria_en_vetas_4.jpg",
+        "img/mineria_en_vetas_5.jpg"
+      ],
+      "archivo": "paquetes/duocraft_mineria_en_vetas.mcpack",
+      "nombreArchivo": "DUOCRAFT_Mineria_en_vetas.mcpack",
+      "fecha": "2026-11-30",
+      "tamano": "20 KB",
+      "version": "Bedrock 1.21.90 o más nuevo",
+      "etiquetas": [
+        "vetas",
+        "minar",
+        "mineria",
+        "veta",
+        "minerales",
+        "diamante",
+        "hierro",
+        "pico",
+        "vein miner",
+        "supervivencia",
+        "mod"
+      ],
+      "tiene_pro": true,
+      "archivo_pro": "assets/contenido/duocraft_mineria_en_vetas_pro.mcpack",
+      "nombreArchivoPro": "DUOCRAFT_Mineria_en_vetas_PRO.mcpack",
+      "lista_pro": [
+        "Vetas de hasta 128 bloques.",
+        "Fundido automático: hierro, cobre y oro salen en lingote; los escombros antiguos, en fragmento de netherita.",
+        "Con Toque de seda no funde; Fortuna se aplica antes de fundir. El primer bloque, el que rompes tú, sale normal."
+      ],
+      "sha256": "b3521b7b053a899498e7107e4641aec967a7954c80d4efb65e4fc717a853ea5a",
+      "bytes": 20001,
+      "sha256_pro": "2fbf0dba54b2e4d13feaf87888af9b0c703cff5cd79192529c2fdd60194c88fc",
+      "bytes_pro": 20744
+    },
+    {
+      "id": "cosecha-con-un-toque",
+      "probado": {
+        "bedrock": "26.65",
+        "fecha": "2026-11-26"
+      },
+      "tipo": "addon",
+      "titulo": "Cosecha con un toque",
+      "resumen": "Toca un cultivo maduro y se cosecha y queda replantado.",
+      "descripcion": "Toca un cultivo maduro (clic derecho en PC) y se cosecha y queda replantado: trigo, zanahoria, papa, betabel y verruga del Nether.\n\n- Suelta lo mismo que al romperlo, menos la semilla que se queda plantada.\n- Agachado se usa el clic normal.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Packs de comportamiento > Disponible > activa \"DUOCRAFT: Cosecha con un toque\". No hay que activar experimentos.\n\nLas capturas son del juego real (las de la azada, de la versión PRO).\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
+      "portada": "img/cosecha_con_un_toque_portada.jpg",
+      "capturas": [
+        "img/cosecha_con_un_toque_1.jpg",
+        "img/cosecha_con_un_toque_2.jpg",
+        "img/cosecha_con_un_toque_3.jpg",
+        "img/cosecha_con_un_toque_4.jpg",
+        "img/cosecha_con_un_toque_5.jpg"
+      ],
+      "archivo": "paquetes/duocraft_cosecha_con_un_toque.mcpack",
+      "nombreArchivo": "DUOCRAFT_Cosecha_con_un_toque.mcpack",
+      "fecha": "2026-11-30",
+      "tamano": "15 KB",
+      "version": "Bedrock 1.21.90 o más nuevo",
+      "etiquetas": [
+        "cosecha",
+        "cosechar",
+        "cultivos",
+        "trigo",
+        "zanahoria",
+        "papa",
+        "betabel",
+        "replantar",
+        "granja",
+        "azada",
+        "supervivencia",
+        "mod"
+      ],
+      "tiene_pro": true,
+      "archivo_pro": "assets/contenido/duocraft_cosecha_con_un_toque_pro.mcpack",
+      "nombreArchivoPro": "DUOCRAFT_Cosecha_con_un_toque_PRO.mcpack",
+      "lista_pro": [
+        "Con una azada en la mano cosecha 3x3 de un toque (5x5 con la azada de netherita).",
+        "Lo cosechado llega directo a tu inventario (lo que no cabe cae al suelo)."
+      ],
+      "sha256": "dcbc20c2a922824e1c6c9e898c00ecde8f2b1eb1adc8b76215f7f6b924eaf3e4",
+      "bytes": 15752,
+      "sha256_pro": "3846f5522e9426147026042e24e218e8cb43baa33b379bfde319c64701472b23",
+      "bytes_pro": 16492
+    },
+    {
+      "id": "elevadores-de-pico",
+      "probado": {
+        "bedrock": "26.65",
+        "fecha": "2026-11-26"
+      },
+      "tipo": "addon",
+      "titulo": "Elevadores de Pico",
+      "resumen": "Párate en el elevador y salta para subir de piso; agáchate para bajar.",
+      "descripcion": "Bloque \"Elevador de Pico\": párate encima y salta para subir al siguiente elevador de arriba; agáchate para bajar.\n\n- Misma columna, hasta 32 bloques entre pisos.\n- Necesita 2 bloques de aire encima del de llegada.\n- Receta: 8 lanas blancas + perla de ender = 2 elevadores.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Packs de comportamiento > Disponible > activa \"DUOCRAFT: Elevadores de Pico\". No hay que activar experimentos.\n\nLas capturas son del juego real (las de colores, de la versión PRO).\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
+      "portada": "img/elevadores_de_pico_portada.jpg",
+      "capturas": [
+        "img/elevadores_de_pico_1.jpg",
+        "img/elevadores_de_pico_2.jpg",
+        "img/elevadores_de_pico_3.jpg",
+        "img/elevadores_de_pico_4.jpg"
+      ],
+      "archivo": "paquetes/duocraft_elevadores_de_pico.mcaddon",
+      "nombreArchivo": "DUOCRAFT_Elevadores_de_Pico.mcaddon",
+      "fecha": "2026-11-30",
+      "tamano": "25 KB",
+      "version": "Bedrock 1.21.90 o más nuevo",
+      "etiquetas": [
+        "elevador",
+        "elevadores",
+        "subir",
+        "bajar",
+        "pisos",
+        "ascensor",
+        "lana",
+        "perla",
+        "construccion",
+        "mod"
+      ],
+      "tiene_pro": true,
+      "archivo_pro": "assets/contenido/duocraft_elevadores_de_pico_pro.mcaddon",
+      "nombreArchivoPro": "DUOCRAFT_Elevadores_de_Pico_PRO.mcaddon",
+      "lista_pro": [
+        "16 colores (elevador + tinte) y uno de cristal (elevador + vidrio); cada color viaja solo con los de su color.",
+        "Hasta 128 bloques entre pisos.",
+        "Te dice en qué piso estás (\"Piso 2 de 5\")."
+      ],
+      "sha256": "ecfdb3abeb24b3a5a713f8f1cf189a8c334442829ba37ada0ca987a2b9475b33",
+      "bytes": 25677,
+      "sha256_pro": "1ae0df0aedd5e2cb097ebe68b9acbf65de622579462d592ebfee5174162ea02c",
+      "bytes_pro": 51904
+    },
+    {
+      "id": "antorcha-en-la-mano",
+      "probado": {
+        "bedrock": "26.65",
+        "fecha": "2026-11-26"
+      },
+      "tipo": "addon",
+      "titulo": "Antorcha en la mano",
+      "resumen": "Con una antorcha en la mano alumbras a tu alrededor mientras caminas.",
+      "descripcion": "Con un objeto que da luz en la mano alumbras a tu alrededor mientras caminas: antorchas, linternas, piedra luminosa, linterna de mar, cubeta de lava, vara del End, bayas luminosas, fogatas, ranaluces y más.\n\n- Cada uno da la luz que daría colocado.\n- Pone una luz invisible solo en espacios de aire (nunca cambia otros bloques) y la quita al moverte.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Packs de comportamiento > Disponible > activa \"DUOCRAFT: Antorcha en la mano\". No hay que activar experimentos.\n\nLas capturas son del juego real (otra mano y suelo, de la versión PRO).\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
+      "portada": "img/antorcha_en_la_mano_portada.jpg",
+      "capturas": [
+        "img/antorcha_en_la_mano_1.jpg",
+        "img/antorcha_en_la_mano_2.jpg",
+        "img/antorcha_en_la_mano_3.jpg"
+      ],
+      "archivo": "paquetes/duocraft_antorcha_en_la_mano.mcpack",
+      "nombreArchivo": "DUOCRAFT_Antorcha_en_la_mano.mcpack",
+      "fecha": "2026-11-30",
+      "tamano": "21 KB",
+      "version": "Bedrock 1.21.90 o más nuevo",
+      "etiquetas": [
+        "antorcha",
+        "luz",
+        "alumbrar",
+        "linterna",
+        "cuevas",
+        "oscuridad",
+        "dynamic lights",
+        "supervivencia",
+        "mod"
+      ],
+      "tiene_pro": true,
+      "archivo_pro": "assets/contenido/duocraft_antorcha_en_la_mano_pro.mcpack",
+      "nombreArchivoPro": "DUOCRAFT_Antorcha_en_la_mano_PRO.mcpack",
+      "lista_pro": [
+        "También alumbra lo que traes en la otra mano.",
+        "Los objetos de luz tirados en el suelo también alumbran."
+      ],
+      "sha256": "f96f3bd6a21a3987b03fdd9d79448ca852dfe4b8539c0201153b0c313fc180cf",
+      "bytes": 21307,
+      "sha256_pro": "e45d2bb7d035731c9803ba2366c42cdd69c477956c46bb3415d46985899606df",
+      "bytes_pro": 22359
+    },
+    {
+      "id": "casa-inicial-de-pico",
+      "probado": {
+        "bedrock": "26.65",
+        "fecha": "2026-11-26"
+      },
+      "tipo": "addon",
+      "titulo": "Casa inicial de Pico",
+      "resumen": "Coloca el bloque \"Casa de Pico\" y se construye una casa de 7x7 con todo lo básico.",
+      "descripcion": "Coloca el bloque \"Casa de Pico\" y se construye una casa de 7x7 con la puerta hacia ti: cama, mesa de trabajo, horno, cofre, alfombra, 2 linternas y 4 ventanas.\n\n- Si en el espacio hay algo construido, no construye nada, te avisa y te devuelve el bloque.\n- Receta: 4 troncos de roble + 4 piedras labradas + mesa de trabajo.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Packs de comportamiento > Disponible > activa \"DUOCRAFT: Casa inicial de Pico\". No hay que activar experimentos.\n\nLas capturas son del juego real, de la casa de la versión PRO.\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
+      "portada": "img/casa_inicial_de_pico_portada.jpg",
+      "capturas": [
+        "img/casa_inicial_de_pico_1.jpg",
+        "img/casa_inicial_de_pico_2.jpg",
+        "img/casa_inicial_de_pico_3.jpg",
+        "img/casa_inicial_de_pico_4.jpg"
+      ],
+      "archivo": "paquetes/duocraft_casa_inicial_de_pico.mcaddon",
+      "nombreArchivo": "DUOCRAFT_Casa_inicial_de_Pico.mcaddon",
+      "fecha": "2026-11-30",
+      "tamano": "27 KB",
+      "version": "Bedrock 1.21.90 o más nuevo",
+      "etiquetas": [
+        "casa",
+        "casa inicial",
+        "construir",
+        "construccion",
+        "refugio",
+        "cama",
+        "supervivencia",
+        "mod"
+      ],
+      "tiene_pro": true,
+      "archivo_pro": "assets/contenido/duocraft_casa_inicial_de_pico_pro.mcaddon",
+      "nombreArchivoPro": "DUOCRAFT_Casa_inicial_de_Pico_PRO.mcaddon",
+      "lista_pro": [
+        "En lugar de la casa chica: casa de 2 pisos de 9x9.",
+        "Abajo: cocina con horno, ahumador y alto horno, 2 cofres, mesa de trabajo, alfombra.",
+        "Arriba (por escalera de mano): 2 camas, cofre y ventanas.",
+        "Atrás, un huerto cercado con agua y trigo maduro."
+      ],
+      "sha256": "2fcffadca9a5f0eeab25512f95d6a2221100fe712a5448a0305a7d6d8fb3b17c",
+      "bytes": 27462,
+      "sha256_pro": "3b1d573b443b35c750356bcda6e64c276707a8b0ddf6b6024bd7e55e2441881a",
+      "bytes_pro": 30798
     },
     {
       "id": "minerales-que-brillan",
@@ -47,7 +294,7 @@
         "bedrock": "26.65",
         "fecha": "2026-11-26"
       },
-      "tipo": "addon",
+      "tipo": "textura",
       "titulo": "Minerales que brillan",
       "resumen": "Los minerales brillan en la oscuridad de las cuevas: encuentra diamantes sin antorchas.",
       "descripcion": "El primer add-on de DUOCRAFT. Cambia el dibujo de 19 minerales para que se vean en la oscuridad: diamante, esmeralda, oro, hierro, cobre, redstone, lapislázuli y carbón (en piedra y en pizarra profunda), oro del Nether y escombros antiguos.\n\nCon Visuales vibrantes (o RTX) los minerales BRILLAN de verdad. Sin Visuales vibrantes se ven con colores más vivos y un borde oscuro, pero no brillan.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después actívalo en Ajustes > Recursos globales > Mis paquetes > \"DUOCRAFT: Minerales que brillan\". Para ver el brillo: Ajustes > Video > Modo de gráficos > Visuales vibrantes.\n\nSolo cambia texturas: no toca tus mundos. Las capturas son del juego real: la misma cueva de noche, con una sola antorcha al fondo.",
@@ -77,6 +324,97 @@
       ],
       "sha256": "fc67c7157286441200c78ffc62c4dde8e42fec09a6faa651bb809cb6fbb71637",
       "bytes": 38106
+    },
+    {
+      "id": "skins-de-pico",
+      "probado": {
+        "bedrock": "26.65",
+        "fecha": "2026-11-29"
+      },
+      "tipo": "skin",
+      "titulo": "Skins de Pico",
+      "resumen": "6 skins de Pico, el minero de DUOCRAFT: clásico, explorador, granjero, del Nether, de las profundidades y de diamante.",
+      "descripcion": "6 skins de Pico con su cara de siempre, sombreado y segunda capa:\n\n- Clásico: casco de minero y pico de diamante en la espalda.\n- Explorador: sombrero caqui, correa con brújula y mapa en la espalda.\n- Granjero: sombrero de paja y overol.\n- Del Nether: casco de netherita.\n- De las profundidades: lámpara cian y mochila.\n- De diamante: chaleco con ribetes amarillos y la gema al centro.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después: Vestidor > busca \"DUOCRAFT: Skins de Pico\" y ponte una.\n\nDibujo 100 % propio.\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
+      "portada": "img/skins6_portada.jpg",
+      "capturas": [
+        "img/skins6_todas.jpg",
+        "img/skins6_vestidor.jpg"
+      ],
+      "skins": [
+        "img/skin6_pico_clasico.png",
+        "img/skin6_pico_explorador.png",
+        "img/skin6_pico_granjero.png",
+        "img/skin6_pico_nether.png",
+        "img/skin6_pico_sculk.png",
+        "img/skin6_pico_diamante.png"
+      ],
+      "nombresSkins": [
+        "Clásico",
+        "Explorador",
+        "Granjero",
+        "Del Nether",
+        "Profundidades",
+        "De diamante"
+      ],
+      "archivo": "paquetes/duocraft_skins_pico.mcpack",
+      "nombreArchivo": "DUOCRAFT_Skins_de_Pico.mcpack",
+      "fecha": "2026-11-30",
+      "tamano": "24 KB",
+      "version": "Bedrock",
+      "etiquetas": [
+        "skin",
+        "skins",
+        "pico",
+        "minero",
+        "explorador",
+        "granjero",
+        "nether",
+        "diamante",
+        "personaje",
+        "vestidor"
+      ],
+      "sha256": "7f22830079899f3519d4b4a7114d8b25ff150eafa10fb8538f6eb483aeb6cfa2",
+      "bytes": 24998
+    },
+    {
+      "id": "un-solo-bloque-de-pico",
+      "probado": {
+        "bedrock": "26.65",
+        "fecha": "2026-11-26"
+      },
+      "tipo": "mundo",
+      "titulo": "Un solo bloque de Pico",
+      "llaves": 2,
+      "resumen": "Empiezas sobre un solo bloque en el vacío; cada vez que lo rompes vuelve distinto. 7 fases y 10 retos.",
+      "descripcion": "Empiezas sobre un solo bloque en el vacío; cada vez que lo rompes vuelve distinto.\n\n- 7 fases: pradera, bosque, mina, lo profundo, Nether, End y el tesoro de Pico.\n- Cofres (2 fijos para no atorarse), animales y monstruos por fase.\n- 10 retos con premio (el último, una elítra).\n- El avance se guarda en el mundo.\n\nCómo usarlo: toca INSTALAR y Minecraft importa el mundo solo. Lo encuentras en Jugar > Mundos.\n\nLas capturas son del juego real.\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
+      "portada": "img/unbloque_portada.jpg",
+      "capturas": [
+        "img/unbloque_1.jpg",
+        "img/unbloque_2.jpg",
+        "img/unbloque_3.jpg",
+        "img/unbloque_4.jpg",
+        "img/unbloque_5.jpg",
+        "img/unbloque_6.jpg"
+      ],
+      "archivo": "paquetes/duocraft_un_solo_bloque.mcworld",
+      "nombreArchivo": "DUOCRAFT_Un_solo_bloque_de_Pico.mcworld",
+      "fecha": "2026-11-30",
+      "tamano": "23 KB",
+      "version": "Bedrock 1.21.90 o más nuevo",
+      "etiquetas": [
+        "un bloque",
+        "one block",
+        "oneblock",
+        "mundo",
+        "mapa",
+        "vacio",
+        "skyblock",
+        "retos",
+        "fases",
+        "supervivencia"
+      ],
+      "sha256": "5cd765e833ec978873f798efc09eb988b5f8da437a23edab8dc6288cf85bd665",
+      "bytes": 23677
     }
   ],
   "videoGeneral": ""
