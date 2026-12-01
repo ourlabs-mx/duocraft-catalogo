@@ -1,6 +1,6 @@
 {
   "_nota": "Catálogo de DUOCRAFT (todo contenido propio). Esta copia viene dentro de la app; la oficial vive en GitHub Pages con el mismo formato. Rutas 'assets/...' = dentro de la app; rutas relativas = junto al catalogo.json en internet. tipo: addon | mundo | skin | textura | reto. fecha = día en que se agrega (lo de los últimos 7 días sale en 'Nuevo esta semana'). probado = {bedrock, fecha} de la prueba real (sello PROBADO; sin prueba no se pone). videoAyuda = video corto del canal de cómo se instala y usa (botón '¿NO TE FUNCIONÓ?'; sin video no sale el botón). publicoDesde = fecha y hora en que sale gratis para todos (antes, solo con el Pase DUOCRAFT; solo cuando las compras estén encendidas). videoGeneral = video \"Cómo instalar\" (botón ¿NO TE FUNCIONÓ? de las piezas sin video propio). PRO: archivo_pro SIEMPRE \"assets/contenido/...\" (va dentro del APK de la beta, nunca al GitHub público).",
-  "version": 14,
+  "version": 20,
   "items": [
     {
       "id": "tala-de-pico",
@@ -237,8 +237,8 @@
       ],
       "sha256": "f96f3bd6a21a3987b03fdd9d79448ca852dfe4b8539c0201153b0c313fc180cf",
       "bytes": 21307,
-      "sha256_pro": "e45d2bb7d035731c9803ba2366c42cdd69c477956c46bb3415d46985899606df",
-      "bytes_pro": 22359
+      "sha256_pro": "f8081bbdf8bf63c16811a29ad498ab2fbd488cc7a3ddbeaf3a9fea4b245bd05b",
+      "bytes_pro": 22346
     },
     {
       "id": "casa-inicial-de-pico",
@@ -461,12 +461,13 @@
       "tipo": "addon",
       "titulo": "Ver los chunks",
       "resumen": "El F3+G de Java, ahora en Bedrock: usa una brújula y ves con líneas verdes las orillas del chunk donde estás.",
-      "descripcion": "Bedrock no trae F3+G como Java. Con este add-on, usa una brújula y aparecen líneas verdes continuas en las orillas del chunk donde estás: 4 postes en las esquinas y el cuadro del chunk a la altura de tus pies. La misma brújula las quita.\n\n- Abajo dice \"Chunk X, Z\": el número del chunk.\n- Las líneas brillan solas: se ven de día, de noche y en cuevas sin luz.\n- Van contigo de chunk en chunk y suben o bajan contigo.\n- Sigue prendido aunque salgas y vuelvas a entrar al mundo.\n- Funciona en la superficie, el Nether y el End.\n- No pone ni quita bloques.\n- En PC: clic derecho con la brújula. En celular: toca la pantalla con la brújula en la mano, apuntando al aire.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Packs de comportamiento > Disponible > activa \"DUOCRAFT: Ver los chunks\". No hay que activar experimentos.\n\nLas capturas son del juego real.\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
+      "descripcion": "Bedrock no trae F3+G como Java. Con este add-on, usa una brújula y aparecen líneas verdes continuas en las orillas del chunk donde estás: 4 postes en las esquinas y el cuadro del chunk a la altura de tus pies. La misma brújula las quita.\n\n- Abajo dice \"Chunk X, Z\": el número del chunk.\n- Las líneas brillan solas: se ven de día, de noche y en cuevas sin luz.\n- Van contigo de chunk en chunk y suben o bajan contigo.\n- Sigue prendido aunque salgas y vuelvas a entrar al mundo.\n- Funciona en la superficie, el Nether y el End.\n- No pone ni quita bloques.\n- En PC: clic derecho con la brújula. En celular: toca la pantalla con la brújula en la mano, apuntando al aire.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Packs de comportamiento > Disponible > activa \"DUOCRAFT: Ver los chunks\". No hay que activar experimentos.\n\nLas capturas son del juego real. La que dice SOLO PRO es de la versión PRO.\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
       "portada": "img/ver_los_chunks_lineas_portada_b.jpg",
       "capturas": [
         "img/ver_los_chunks_lineas_1b.jpg",
         "img/ver_los_chunks_lineas_2b.jpg",
-        "img/ver_los_chunks_lineas_3b.jpg"
+        "img/ver_los_chunks_lineas_3b.jpg",
+        "img/ver_los_chunks_lineas_4b.jpg"
       ],
       "archivo": "paquetes/duocraft_ver_los_chunks.mcaddon",
       "nombreArchivo": "DUOCRAFT_Ver_los_chunks.mcaddon",
@@ -485,8 +486,17 @@
         "mod",
         "addon"
       ],
+      "tiene_pro": true,
+      "archivo_pro": "assets/contenido/duocraft_ver_los_chunks_pro.mcaddon",
+      "nombreArchivoPro": "DUOCRAFT_Ver_los_chunks_PRO.mcaddon",
+      "lista_pro": [
+        "En un chunk de slime las líneas salen verde lima y abajo dice \"chunk de SLIME (abajo de Y 40)\"; en los demás dice \"sin slime\".",
+        "El aviso de slime sale solo en el mundo normal (no en el Nether ni en el End), porque los slimes de chunk solo salen ahí."
+      ],
       "sha256": "cf4772e00014fe104aa108fb2af83668ba34d926f5dcc541942543a871b00958",
-      "bytes": 29664
+      "bytes": 29664,
+      "sha256_pro": "0087971b5ca42cbf600b1da193f209b9168527e32f1b25ab09eff3de1e5f8f85",
+      "bytes_pro": 33986
     }
   ],
   "videoGeneral": ""
