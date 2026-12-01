@@ -451,41 +451,6 @@
       ],
       "sha256": "9c438507ff9f1722aa8f974402fd6489df51648cf118f52f0998d7faa2553be7",
       "bytes": 42227
-    },
-    {
-      "id": "ver-los-chunks",
-      "probado": {
-        "bedrock": "26.65",
-        "fecha": "2026-12-01"
-      },
-      "tipo": "addon",
-      "titulo": "Ver los chunks",
-      "resumen": "El F3+G de Java, ahora en Bedrock: usa una brújula y ves las orillas del chunk donde estás.",
-      "descripcion": "Bedrock no trae F3+G como Java. Con este add-on, usa una brújula y se dibujan con luces azules las 4 orillas del chunk donde estás: las 4 esquinas de arriba a abajo y la línea del borde a la altura de tus pies. La misma brújula lo apaga.\n\n- Abajo dice \"Chunk X, Z\": el número del chunk.\n- Las luces se mueven contigo al pasar a otro chunk.\n- Se ve de día, de noche y en cuevas sin luz.\n- Sigue prendido aunque salgas y vuelvas a entrar al mundo. Funciona también en el Nether y el End.\n- No pone ni quita bloques: son solo luces.\n- En PC: clic derecho con la brújula. En celular: toca la pantalla con la brújula en la mano, apuntando al aire.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Packs de comportamiento > Disponible > activa \"DUOCRAFT: Ver los chunks\". No hay que activar experimentos.\n\nLas capturas son del juego real.\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
-      "portada": "img/ver_los_chunks_portada_b.jpg",
-      "capturas": [
-        "img/ver_los_chunks_1b.jpg",
-        "img/ver_los_chunks_2b.jpg"
-      ],
-      "archivo": "paquetes/duocraft_ver_los_chunks.mcpack",
-      "nombreArchivo": "DUOCRAFT_Ver_los_chunks.mcpack",
-      "fecha": "2026-12-01",
-      "tamano": "15 KB",
-      "version": "Bedrock 1.21.90 o más nuevo",
-      "etiquetas": [
-        "chunks",
-        "bordes de chunk",
-        "chunk borders",
-        "F3+G",
-        "brujula",
-        "slime",
-        "granjas",
-        "construccion",
-        "mod",
-        "addon"
-      ],
-      "sha256": "dfbcb6c3685366abc46c1d93b5961d39fac114a5eea6b7df2c6854d3d88b3bcb",
-      "bytes": 15343
     }
   ],
   "videoGeneral": ""
