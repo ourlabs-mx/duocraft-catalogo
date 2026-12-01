@@ -1,6 +1,6 @@
 {
   "_nota": "Catálogo de DUOCRAFT (todo contenido propio). Esta copia viene dentro de la app; la oficial vive en GitHub Pages con el mismo formato. Rutas 'assets/...' = dentro de la app; rutas relativas = junto al catalogo.json en internet. tipo: addon | mundo | skin | textura | reto. fecha = día en que se agrega (lo de los últimos 7 días sale en 'Nuevo esta semana'). probado = {bedrock, fecha} de la prueba real (sello PROBADO; sin prueba no se pone). videoAyuda = video corto del canal de cómo se instala y usa (botón '¿NO TE FUNCIONÓ?'; sin video no sale el botón). publicoDesde = fecha y hora en que sale gratis para todos (antes, solo con el Pase DUOCRAFT; solo cuando las compras estén encendidas). videoGeneral = video \"Cómo instalar\" (botón ¿NO TE FUNCIONÓ? de las piezas sin video propio). PRO: archivo_pro SIEMPRE \"assets/contenido/...\" (va dentro del APK de la beta, nunca al GitHub público).",
-  "version": 7,
+  "version": 8,
   "items": [
     {
       "id": "tala-de-pico",
@@ -62,14 +62,14 @@
       "tipo": "addon",
       "titulo": "Minería en vetas",
       "resumen": "Rompe un mineral con tu pico y se mina toda la veta. Agáchate para minar un solo bloque.",
-      "descripcion": "Con un pico en la mano, al romper un mineral se mina toda la veta: hasta 64 bloques, también en diagonal y aunque cruce de piedra a pizarra.\n\n- ¿Quieres minar un solo bloque? Agáchate.\n- Pide el pico correcto para cada mineral.\n- Respeta Fortuna y Toque de seda.\n- Lo que suelta la veta y la experiencia aparecen juntos donde rompiste el primer bloque.\n- Gasta durabilidad y se detiene antes de romper tu pico.\n\nMinerales: carbón, hierro, cobre, oro, lapislázuli, redstone, diamante, esmeralda, oro del Nether, cuarzo y escombros antiguos.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Packs de comportamiento > Disponible > activa \"DUOCRAFT: Minería en vetas\". No hay que activar experimentos.\n\nLas capturas son del juego real.\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
-      "portada": "img/mineria_en_vetas_portada.jpg",
+      "descripcion": "Con un pico en la mano, al romper un mineral se mina toda la veta: hasta 64 bloques, también en diagonal y aunque cruce de piedra a pizarra.\n\n- ¿Quieres minar un solo bloque? Agáchate.\n- Pide el pico correcto para cada mineral.\n- Respeta Fortuna y Toque de seda.\n- Lo que suelta la veta y la experiencia aparecen juntos donde rompiste el primer bloque.\n- Gasta durabilidad y se detiene antes de romper tu pico.\n\nMinerales: carbón, hierro, cobre, oro, lapislázuli, redstone, diamante, esmeralda, oro del Nether, cuarzo y escombros antiguos.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Packs de comportamiento > Disponible > activa \"DUOCRAFT: Minería en vetas\". No hay que activar experimentos.\n\nLas capturas son del juego real. Las que dicen SOLO PRO son de la versión PRO.\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
+      "portada": "img/mineria_en_vetas_portada_b.jpg",
       "capturas": [
-        "img/mineria_en_vetas_1.jpg",
-        "img/mineria_en_vetas_2.jpg",
-        "img/mineria_en_vetas_3.jpg",
-        "img/mineria_en_vetas_4.jpg",
-        "img/mineria_en_vetas_5.jpg"
+        "img/mineria_en_vetas_1b.jpg",
+        "img/mineria_en_vetas_2b.jpg",
+        "img/mineria_en_vetas_3b.jpg",
+        "img/mineria_en_vetas_4b.jpg",
+        "img/mineria_en_vetas_5b.jpg"
       ],
       "archivo": "paquetes/duocraft_mineria_en_vetas.mcpack",
       "nombreArchivo": "DUOCRAFT_Mineria_en_vetas.mcpack",
@@ -111,14 +111,14 @@
       "tipo": "addon",
       "titulo": "Cosecha con un toque",
       "resumen": "Toca un cultivo maduro y se cosecha y queda replantado.",
-      "descripcion": "Toca un cultivo maduro (clic derecho en PC) y se cosecha y queda replantado: trigo, zanahoria, papa, betabel y verruga del Nether.\n\n- Suelta lo mismo que al romperlo, menos la semilla que se queda plantada.\n- Agachado se usa el clic normal.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Packs de comportamiento > Disponible > activa \"DUOCRAFT: Cosecha con un toque\". No hay que activar experimentos.\n\nLas capturas son del juego real (las de la azada, de la versión PRO).\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
-      "portada": "img/cosecha_con_un_toque_portada.jpg",
+      "descripcion": "Toca un cultivo maduro (clic derecho en PC) y se cosecha y queda replantado: trigo, zanahoria, papa, betabel y verruga del Nether.\n\n- Suelta lo mismo que al romperlo, menos la semilla que se queda plantada.\n- Agachado se usa el clic normal.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Packs de comportamiento > Disponible > activa \"DUOCRAFT: Cosecha con un toque\". No hay que activar experimentos.\n\nLas capturas son del juego real. Las que dicen SOLO PRO son de la versión PRO.\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
+      "portada": "img/cosecha_con_un_toque_portada_b.jpg",
       "capturas": [
-        "img/cosecha_con_un_toque_1.jpg",
-        "img/cosecha_con_un_toque_2.jpg",
-        "img/cosecha_con_un_toque_3.jpg",
-        "img/cosecha_con_un_toque_4.jpg",
-        "img/cosecha_con_un_toque_5.jpg"
+        "img/cosecha_con_un_toque_1b.jpg",
+        "img/cosecha_con_un_toque_2b.jpg",
+        "img/cosecha_con_un_toque_3b.jpg",
+        "img/cosecha_con_un_toque_4b.jpg",
+        "img/cosecha_con_un_toque_5b.jpg"
       ],
       "archivo": "paquetes/duocraft_cosecha_con_un_toque.mcpack",
       "nombreArchivo": "DUOCRAFT_Cosecha_con_un_toque.mcpack",
@@ -160,13 +160,13 @@
       "tipo": "addon",
       "titulo": "Elevadores de Pico",
       "resumen": "Párate en el elevador y salta para subir de piso; agáchate para bajar.",
-      "descripcion": "Bloque \"Elevador de Pico\": párate encima y salta para subir al siguiente elevador de arriba; agáchate para bajar.\n\n- Misma columna, hasta 32 bloques entre pisos.\n- Necesita 2 bloques de aire encima del de llegada.\n- Receta: 8 lanas blancas + perla de ender = 2 elevadores.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Packs de comportamiento > Disponible > activa \"DUOCRAFT: Elevadores de Pico\". No hay que activar experimentos.\n\nLas capturas son del juego real (las de colores, de la versión PRO).\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
-      "portada": "img/elevadores_de_pico_portada.jpg",
+      "descripcion": "Bloque \"Elevador de Pico\": párate encima y salta para subir al siguiente elevador de arriba; agáchate para bajar.\n\n- Misma columna, hasta 32 bloques entre pisos.\n- Necesita 2 bloques de aire encima del de llegada.\n- Receta: 8 lanas blancas + perla de ender = 2 elevadores.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Packs de comportamiento > Disponible > activa \"DUOCRAFT: Elevadores de Pico\". No hay que activar experimentos.\n\nLas capturas son del juego real. Las que dicen SOLO PRO son de la versión PRO.\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
+      "portada": "img/elevadores_de_pico_portada_b.jpg",
       "capturas": [
-        "img/elevadores_de_pico_1.jpg",
-        "img/elevadores_de_pico_2.jpg",
-        "img/elevadores_de_pico_3.jpg",
-        "img/elevadores_de_pico_4.jpg"
+        "img/elevadores_de_pico_1b.jpg",
+        "img/elevadores_de_pico_2b.jpg",
+        "img/elevadores_de_pico_3b.jpg",
+        "img/elevadores_de_pico_4b.jpg"
       ],
       "archivo": "paquetes/duocraft_elevadores_de_pico.mcaddon",
       "nombreArchivo": "DUOCRAFT_Elevadores_de_Pico.mcaddon",
@@ -207,12 +207,11 @@
       "tipo": "addon",
       "titulo": "Antorcha en la mano",
       "resumen": "Con una antorcha en la mano alumbras a tu alrededor mientras caminas.",
-      "descripcion": "Con un objeto que da luz en la mano alumbras a tu alrededor mientras caminas: antorchas, linternas, piedra luminosa, linterna de mar, cubeta de lava, vara del End, bayas luminosas, fogatas, ranaluces y más.\n\n- Cada uno da la luz que daría colocado.\n- Pone una luz invisible solo en espacios de aire (nunca cambia otros bloques) y la quita al moverte.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Packs de comportamiento > Disponible > activa \"DUOCRAFT: Antorcha en la mano\". No hay que activar experimentos.\n\nLas capturas son del juego real (otra mano y suelo, de la versión PRO).\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
-      "portada": "img/antorcha_en_la_mano_portada.jpg",
+      "descripcion": "Con un objeto que da luz en la mano alumbras a tu alrededor mientras caminas: antorchas, linternas, piedra luminosa, linterna de mar, cubeta de lava, vara del End, bayas luminosas, fogatas, ranaluces y más.\n\n- Cada uno da la luz que daría colocado.\n- Pone una luz invisible solo en espacios de aire (nunca cambia otros bloques) y la quita al moverte.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Packs de comportamiento > Disponible > activa \"DUOCRAFT: Antorcha en la mano\". No hay que activar experimentos.\n\nLas capturas son del juego real. Las que dicen SOLO PRO son de la versión PRO.\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
+      "portada": "img/antorcha_en_la_mano_portada_b.jpg",
       "capturas": [
-        "img/antorcha_en_la_mano_1.jpg",
-        "img/antorcha_en_la_mano_2.jpg",
-        "img/antorcha_en_la_mano_3.jpg"
+        "img/antorcha_en_la_mano_1b.jpg",
+        "img/antorcha_en_la_mano_2b.jpg"
       ],
       "archivo": "paquetes/duocraft_antorcha_en_la_mano.mcpack",
       "nombreArchivo": "DUOCRAFT_Antorcha_en_la_mano.mcpack",
@@ -234,8 +233,7 @@
       "archivo_pro": "assets/contenido/duocraft_antorcha_en_la_mano_pro.mcpack",
       "nombreArchivoPro": "DUOCRAFT_Antorcha_en_la_mano_PRO.mcpack",
       "lista_pro": [
-        "También alumbra lo que traes en la otra mano.",
-        "Los objetos de luz tirados en el suelo también alumbran."
+        "Los objetos de luz tirados en el suelo también alumbran (en la gratis, solo lo que traes en la mano)."
       ],
       "sha256": "f96f3bd6a21a3987b03fdd9d79448ca852dfe4b8539c0201153b0c313fc180cf",
       "bytes": 21307,
@@ -251,13 +249,13 @@
       "tipo": "addon",
       "titulo": "Casa inicial de Pico",
       "resumen": "Coloca el bloque \"Casa de Pico\" y se construye una casa de 7x7 con todo lo básico.",
-      "descripcion": "Coloca el bloque \"Casa de Pico\" y se construye una casa de 7x7 con la puerta hacia ti: cama, mesa de trabajo, horno, cofre, alfombra, 2 linternas y 4 ventanas.\n\n- Si en el espacio hay algo construido, no construye nada, te avisa y te devuelve el bloque.\n- Receta: 4 troncos de roble + 4 piedras labradas + mesa de trabajo.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Packs de comportamiento > Disponible > activa \"DUOCRAFT: Casa inicial de Pico\". No hay que activar experimentos.\n\nLas capturas son del juego real, de la casa de la versión PRO.\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
-      "portada": "img/casa_inicial_de_pico_portada.jpg",
+      "descripcion": "Coloca el bloque \"Casa de Pico\" y se construye una casa de 7x7 con la puerta hacia ti: cama, mesa de trabajo, horno, cofre, alfombra, 2 linternas y 4 ventanas.\n\n- Si en el espacio hay algo construido, no construye nada, te avisa y te devuelve el bloque.\n- Receta: 4 troncos de roble + 4 piedras labradas + mesa de trabajo.\n\nCómo usarlo: toca INSTALAR y Minecraft lo importa solo. Después, en tu mundo: Editar mundo > Packs de comportamiento > Disponible > activa \"DUOCRAFT: Casa inicial de Pico\". No hay que activar experimentos.\n\nLas capturas son del juego real y TODAS son de la casa de la versión PRO (la gratis hace la casa chica de 7x7).\n\nNo es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.",
+      "portada": "img/casa_inicial_de_pico_portada_b.jpg",
       "capturas": [
-        "img/casa_inicial_de_pico_1.jpg",
-        "img/casa_inicial_de_pico_2.jpg",
-        "img/casa_inicial_de_pico_3.jpg",
-        "img/casa_inicial_de_pico_4.jpg"
+        "img/casa_inicial_de_pico_1b.jpg",
+        "img/casa_inicial_de_pico_2b.jpg",
+        "img/casa_inicial_de_pico_3b.jpg",
+        "img/casa_inicial_de_pico_4b.jpg"
       ],
       "archivo": "paquetes/duocraft_casa_inicial_de_pico.mcaddon",
       "nombreArchivo": "DUOCRAFT_Casa_inicial_de_Pico.mcaddon",
