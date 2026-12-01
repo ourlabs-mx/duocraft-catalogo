@@ -1,6 +1,6 @@
 {
   "_nota": "Catálogo de DUOCRAFT (todo contenido propio). Esta copia viene dentro de la app; la oficial vive en GitHub Pages con el mismo formato. Rutas 'assets/...' = dentro de la app; rutas relativas = junto al catalogo.json en internet. tipo: addon | mundo | skin | textura | reto. fecha = día en que se agrega (lo de los últimos 7 días sale en 'Nuevo esta semana'). probado = {bedrock, fecha} de la prueba real (sello PROBADO; sin prueba no se pone). videoAyuda = video corto del canal de cómo se instala y usa (botón '¿NO TE FUNCIONÓ?'; sin video no sale el botón). publicoDesde = fecha y hora en que sale gratis para todos (antes, solo con el Pase DUOCRAFT; solo cuando las compras estén encendidas). videoGeneral = video \"Cómo instalar\" (botón ¿NO TE FUNCIONÓ? de las piezas sin video propio). PRO: archivo_pro SIEMPRE \"assets/contenido/...\" (va dentro del APK de la beta, nunca al GitHub público).",
-  "version": 10,
+  "version": 11,
   "items": [
     {
       "id": "tala-de-pico",
